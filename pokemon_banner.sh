@@ -38,7 +38,7 @@ for ((i = 0; i < BANNER_LINES; i++)); do
   echo -n "${banner_lines[$i]}"
 done
 
-sleep 1.2
+sleep 0.3
 
 for ((row = START_ROW - 1; row >= 1; row--)); do
   for ((i = 0; i < BANNER_LINES; i++)); do
@@ -47,7 +47,7 @@ for ((row = START_ROW - 1; row >= 1; row--)); do
     tput cup $((row + i)) 0
     echo -n "${banner_lines[$i]}"
   done
-  sleep 0.02
+  sleep 0.005
 done
 
 for ((i = 0; i < BANNER_LINES; i++)); do
